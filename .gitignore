@@ -1,0 +1,14 @@
+# Salesforce authentication and local configuration
+.sf/
+.sfdx/
+**/authInfo.json
+
+# Environment variables and secrets
+.env
+.env.*
+*.key
+*.pem
+
+# Dependencies and temporary files
+node_modules/
+*.log

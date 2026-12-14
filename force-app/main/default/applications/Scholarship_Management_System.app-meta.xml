@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomApplication xmlns="http://soap.sforce.com/2006/04/metadata">
+    <brand>
+        <headerColor>#0070D2</headerColor>
+        <shouldOverrideOrgTheme>false</shouldOverrideOrgTheme>
+    </brand>
+    <description>A Salesforce CRM application to manage student scholarship applications, document verification and approval workflows.</description>
+    <formFactors>Small</formFactors>
+    <formFactors>Large</formFactors>
+    <isNavAutoTempTabsDisabled>false</isNavAutoTempTabsDisabled>
+    <isNavPersonalizationDisabled>false</isNavPersonalizationDisabled>
+    <isNavTabPersistenceDisabled>false</isNavTabPersistenceDisabled>
+    <isOmniPinnedViewEnabled>false</isOmniPinnedViewEnabled>
+    <label>Scholarship Management System</label>
+    <navType>Standard</navType>
+    <tabs>Scholarship_Application__c</tabs>
+    <tabs>Scholarship_Program__c</tabs>
+    <tabs>Scholarship_Review__c</tabs>
+    <tabs>Student__c</tabs>
+    <uiType>Lightning</uiType>
+    <utilityBar>Scholarship_Management_System_UtilityBar</utilityBar>
+</CustomApplication>

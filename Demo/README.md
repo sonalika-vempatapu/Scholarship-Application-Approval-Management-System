@@ -4,7 +4,7 @@ This folder contains the demonstration video for the Scholarship Application & A
 
 ## Demo Video
 
-**Google Drive Link:** [Watch Project Demo](PASTE_YOUR_GOOGLE_DRIVE_LINK_HERE)
+**Google Drive Link:** [Watch Project Demo](https://drive.google.com/drive/folders/1xPEzE9C-axf3-Hk5UU74CPBbq3I5JX2f?usp=sharing)
 
 ## Demo Contents
 

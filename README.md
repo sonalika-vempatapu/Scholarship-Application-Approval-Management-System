@@ -33,5 +33,57 @@ Managing scholarship applications manually can lead to errors, delays, and diffi
 ## Project Outcome
 The system simplifies scholarship application management, improves data accuracy, reduces manual work, and provides better visibility into application progress.
 
-## Project Status
-Core Salesforce implementation completed. Approval rejection testing remains pending.
+## 📁 Project Folder Structure
+
+```text
+Scholarship-Application-Approval-Management-System/
+│
+├── Documentation/
+│   ├── README.md
+│   └── Scholarship Application Project Documentation.pdf.pdf
+│
+├── Screenshots/
+│   ├── Student-Records/
+│   │   └── README.md
+│   │
+│   ├── Scholarship-Programs/
+│   │   └── README.md
+│   │
+│   ├── Applications/
+│   │   └── README.md
+│   │
+│   ├── Validation-Rules/
+│   │   └── README.md
+│   │
+│   ├── Flow-Builder/
+│   │   └── README.md
+│   │
+│   ├── Approval-Process/
+│   │   └── README.md
+│   │
+│   └── Reports-Dashboard/
+│       └── README.md
+│
+├── Demo/
+│   └── README.md
+│
+└── README.md
+```
+
+## 📂 Project Resources
+
+- [Project Documentation](./Documentation/)
+- [Salesforce Screenshots](./Screenshots/)
+- [Project Demo](./Demo/)
+
+## 🧪 Testing Summary
+
+- Student and scholarship validation rules – Passed
+- Record-triggered Flow automation – Passed
+- Scholarship application approval – Passed
+- Reports and dashboards – Passed
+- Approval rejection testing – Pending
+
+## 👩‍💻 Project Status
+
+Core Salesforce implementation completed. Documentation and screenshots uploaded to GitHub. Demo video upload is pending.

@@ -1,14 +1,20 @@
 # Project Demo
 
-This folder contains the demonstration video link for the Scholarship Application & Approval Management System.
+This folder contains the demonstration video for the Scholarship Application & Approval Management System developed using Salesforce CRM.
+
+## Demo Video
+
+**Google Drive Link:** [Watch Project Demo](PASTE_YOUR_GOOGLE_DRIVE_LINK_HERE)
 
 ## Demo Contents
-- Salesforce Application Overview
-- Student and Scholarship Program Management
-- Scholarship Application Workflow
-- Validation Rules
-- Flow Builder Automation
-- Approval Process
-- Reports and Dashboard
 
-The demonstration video will be uploaded to Google Drive.
+1. Salesforce Application Overview
+2. Student Management
+3. Scholarship Program Management
+4. Scholarship Application Workflow
+5. Validation Rules
+6. Flow Builder Automation
+7. Approval Process
+8. Reports and Dashboard
+
+**Note:** The demonstration video will be uploaded soon.
